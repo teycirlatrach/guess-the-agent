@@ -1,0 +1,362 @@
+[
+  {
+    "id": "astra",
+    "name": "Astra",
+    "role": "Controller",
+    "origin": "Ghana",
+    "abilities": [
+      "Nova Pulse",
+      "Nebula",
+      "Gravity Well"
+    ],
+    "ultimate": "Cosmic Divide"
+  },
+  {
+    "id": "breach",
+    "name": "Breach",
+    "role": "Initiator",
+    "origin": "Sweden",
+    "abilities": [
+      "Flashpoint",
+      "Fault Line",
+      "Aftershock"
+    ],
+    "ultimate": "Rolling Thunder"
+  },
+  {
+    "id": "brimstone",
+    "name": "Brimstone",
+    "role": "Controller",
+    "origin": "United States",
+    "abilities": [
+      "Incendiary",
+      "Sky Smoke",
+      "Stim Beacon"
+    ],
+    "ultimate": "Orbital Strike"
+  },
+  {
+    "id": "chamber",
+    "name": "Chamber",
+    "role": "Sentinel",
+    "origin": "France",
+    "abilities": [
+      "Headhunter",
+      "Rendezvous",
+      "Trademark"
+    ],
+    "ultimate": "Tour De Force"
+  },
+  {
+    "id": "clove",
+    "name": "Clove",
+    "role": "Controller",
+    "origin": "Scotland (UK)",
+    "abilities": [
+      "Meddle",
+      "Ruse",
+      "Pick-me-up"
+    ],
+    "ultimate": "Not Dead Yet"
+  },
+  {
+    "id": "cypher",
+    "name": "Cypher",
+    "role": "Sentinel",
+    "origin": "Morocco",
+    "abilities": [
+      "Cyber Cage",
+      "Spycam",
+      "Trapwire"
+    ],
+    "ultimate": "Neural Theft"
+  },
+  {
+    "id": "deadlock",
+    "name": "Deadlock",
+    "role": "Sentinel",
+    "origin": "Norway",
+    "abilities": [
+      "Sonic Sensor",
+      "GravNet",
+      "Barrier Mesh"
+    ],
+    "ultimate": "Annihilation"
+  },
+  {
+    "id": "fade",
+    "name": "Fade",
+    "role": "Initiator",
+    "origin": "Turkey",
+    "abilities": [
+      "Seize",
+      "Haunt",
+      "Prowler"
+    ],
+    "ultimate": "Nightfall"
+  },
+  {
+    "id": "gekko",
+    "name": "Gekko",
+    "role": "Initiator",
+    "origin": "United States",
+    "abilities": [
+      "Wingman",
+      "Dizzy",
+      "Mosh Pit"
+    ],
+    "ultimate": "Thrash"
+  },
+  {
+    "id": "harbor",
+    "name": "Harbor",
+    "role": "Controller",
+    "origin": "India",
+    "abilities": [
+      "High Tide",
+      "Cove",
+      "Storm Surge"
+    ],
+    "ultimate": "Reckoning"
+  },
+  {
+    "id": "hush",
+    "name": "Hush",
+    "role": "Duelist",
+    "origin": "China",
+    "abilities": [
+      "Flashbulb",
+      "Displacement",
+      "Flow"
+    ],
+    "ultimate": "Suspension"
+  },
+  {
+    "id": "iso",
+    "name": "Iso",
+    "role": "Duelist",
+    "origin": "China",
+    "abilities": [
+      "Undercut",
+      "Double Tap",
+      "Contingency"
+    ],
+    "ultimate": "Kill Contract"
+  },
+  {
+    "id": "jett",
+    "name": "Jett",
+    "role": "Duelist",
+    "origin": "South Korea",
+    "abilities": [
+      "Updraft",
+      "Tailwind",
+      "Cloudburst"
+    ],
+    "ultimate": "Blade Storm"
+  },
+  {
+    "id": "kayo",
+    "name": "KAY/O",
+    "role": "Initiator",
+    "origin": null,
+    "abilities": [
+      "FLASH/drive",
+      "ZERO/point",
+      "FRAG/ment"
+    ],
+    "ultimate": "NULL/cmd"
+  },
+  {
+    "id": "killjoy",
+    "name": "Killjoy",
+    "role": "Sentinel",
+    "origin": "Germany",
+    "abilities": [
+      "Alarmbot",
+      "Turret",
+      "Nanoswarm"
+    ],
+    "ultimate": "Lockdown"
+  },
+  {
+    "id": "miks",
+    "name": "Miks",
+    "role": "Controller",
+    "origin": "Croatia",
+    "abilities": [
+      "Harmonize",
+      "Waveform",
+      "M-pulse"
+    ],
+    "ultimate": "Bassquake"
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "role": "Duelist",
+    "origin": "Philippines",
+    "abilities": [
+      "Relay Bolt",
+      "High Gear",
+      "Fast Lane"
+    ],
+    "ultimate": "Overdrive"
+  },
+  {
+    "id": "omen",
+    "name": "Omen",
+    "role": "Controller",
+    "origin": null,
+    "abilities": [
+      "Paranoia",
+      "Dark Cover",
+      "Shrouded Step"
+    ],
+    "ultimate": "From the Shadows"
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "role": "Duelist",
+    "origin": "United Kingdom",
+    "abilities": [
+      "Hot Hands",
+      "Curveball",
+      "Blaze"
+    ],
+    "ultimate": "Run it Back"
+  },
+  {
+    "id": "raze",
+    "name": "Raze",
+    "role": "Duelist",
+    "origin": "Brazil",
+    "abilities": [
+      "Blast Pack",
+      "Paint Shells",
+      "Boom Bot"
+    ],
+    "ultimate": "Showstopper"
+  },
+  {
+    "id": "reyna",
+    "name": "Reyna",
+    "role": "Duelist",
+    "origin": "Mexico",
+    "abilities": [
+      "Devour",
+      "Dismiss",
+      "Leer"
+    ],
+    "ultimate": "Empress"
+  },
+  {
+    "id": "sage",
+    "name": "Sage",
+    "role": "Sentinel",
+    "origin": "China",
+    "abilities": [
+      "Slow Orb",
+      "Healing Orb",
+      "Barrier Orb"
+    ],
+    "ultimate": "Resurrection"
+  },
+  {
+    "id": "skye",
+    "name": "Skye",
+    "role": "Initiator",
+    "origin": "Australia",
+    "abilities": [
+      "Trailblazer",
+      "Guiding Light",
+      "Regrowth"
+    ],
+    "ultimate": "Seekers"
+  },
+  {
+    "id": "sova",
+    "name": "Sova",
+    "role": "Initiator",
+    "origin": "Russia",
+    "abilities": [
+      "Shock Bolt",
+      "Recon Bolt",
+      "Owl Drone"
+    ],
+    "ultimate": "Hunter's Fury"
+  },
+  {
+    "id": "tejo",
+    "name": "Tejo",
+    "role": "Initiator",
+    "origin": "Colombia",
+    "abilities": [
+      "Special Delivery",
+      "Guided Salvo",
+      "Stealth Drone"
+    ],
+    "ultimate": "Armageddon"
+  },
+  {
+    "id": "veto",
+    "name": "Veto",
+    "role": "Sentinel",
+    "origin": "Senegal",
+    "abilities": [
+      "Chokehold",
+      "Interceptor",
+      "Crosscut"
+    ],
+    "ultimate": "Evolution"
+  },
+  {
+    "id": "viper",
+    "name": "Viper",
+    "role": "Controller",
+    "origin": "United States",
+    "abilities": [
+      "Poison Cloud",
+      "Toxic Screen",
+      "Snake Bite"
+    ],
+    "ultimate": "Viper's Pit"
+  },
+  {
+    "id": "vyse",
+    "name": "Vyse",
+    "role": "Sentinel",
+    "origin": null,
+    "abilities": [
+      "Shear",
+      "Arc Rose",
+      "Razorvine"
+    ],
+    "ultimate": "Steel Garden"
+  },
+  {
+    "id": "waylay",
+    "name": "Waylay",
+    "role": "Duelist",
+    "origin": "Thailand",
+    "abilities": [
+      "Lightspeed",
+      "Refract",
+      "Saturate"
+    ],
+    "ultimate": "Convergent Paths"
+  },
+  {
+    "id": "yoru",
+    "name": "Yoru",
+    "role": "Duelist",
+    "origin": "Japan",
+    "abilities": [
+      "Blindside",
+      "Gatecrash",
+      "Fakeout"
+    ],
+    "ultimate": "Dimensional Drift"
+  }
+]

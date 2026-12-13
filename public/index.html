@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <meta name="theme-color" content="#22153C" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <title>Guess the Agent 5v5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Logo intro, plays once per visit. Tap to skip. -->
+  <div id="intro" class="intro hidden" aria-hidden="true">
+    <div class="intro-rays"></div>
+    <div class="intro-ring"></div>
+    <div class="logo-mark intro-logo"><img src="img/logo.png" alt="" /></div>
+    <div id="intro-title" class="intro-title">Guess the Agent</div>
+    <div class="intro-sub">5 vs 5</div>
+    <span class="intro-skip">Tap to skip</span>
+  </div>
+
+  <main id="app">
+
+    <!-- HOME -->
+    <section id="screen-home" class="screen">
+      <div class="logo">
+        <div class="logo-mark home-logo"><img src="img/logo.png" alt="Guess the Agent logo" /></div>
+        <span class="logo-small">Valorant party game</span>
+        <h1>Guess<br />the <em>Agent</em></h1>
+        <span class="logo-tag">5 vs 5</span>
+      </div>
+      <label class="field">
+        <span>Nickname</span>
+        <input id="nickname" maxlength="16" autocomplete="off" placeholder="Your name" />
+      </label>
+      <button id="btn-create" class="btn btn-red">Create room</button>
+      <div class="divider"><span>or join friends</span></div>
+      <div class="row">
+        <input id="join-code" class="code-input" maxlength="4" autocomplete="off" placeholder="CODE" />
+        <button id="btn-join" class="btn btn-light">Join</button>
+      </div>
+      <button class="link" data-go="howto">How to play</button>
+    </section>
+
+    <!-- HOW TO PLAY -->
+    <section id="screen-howto" class="screen">
+      <h2>How to play</h2>
+      <ol class="howto">
+        <li>The host creates a room and shares the 4-letter code.</li>
+        <li>Friends join and pick <b class="t-attack">Attack</b> or <b class="t-defense">Defense</b>. Max 5 per team.</li>
+        <li>Each round shows a clue. Type the agent's name before the timer ends.</li>
+        <li>A right answer gives <b>100 down to 10 points</b>: the faster, the more. Points go to your team.</li>
+      </ol>
+      <h3>Modes</h3>
+      <ul class="modes">
+        <li><b>Blur</b> The portrait starts very blurred and gets clearer every 5 seconds.</li>
+        <li><b>Zoom</b> A tiny zoomed piece of the portrait that zooms out every 5 seconds.</li>
+        <li><b>Ability</b> One ability name, then a second, then the ultimate.</li>
+        <li><b>Hints</b> The role, then the origin, then the ultimate's name.</li>
+        <li><b>Mix</b> A random mode each round.</li>
+      </ul>
+      <button class="btn btn-light" data-go="back">Back</button>
+    </section>
+
+    <!-- LOBBY -->
+    <section id="screen-lobby" class="screen">
+      <div class="room-code">
+        <span>Room code</span>
+        <strong id="lobby-code">----</strong>
+        <button id="btn-share" class="chip">Copy invite link</button>
+      </div>
+      <div class="teams">
+        <div class="team team-attack">
+          <h3>Attack <span id="count-attack">0/5</span></h3>
+          <ul id="list-attack"></ul>
+          <button class="btn btn-small" data-team="attack">Join Attack</button>
+        </div>
+        <div class="team team-defense">
+          <h3>Defense <span id="count-defense">0/5</span></h3>
+          <ul id="list-defense"></ul>
+          <button class="btn btn-small" data-team="defense">Join Defense</button>
+        </div>
+      </div>
+      <div class="settings">
+        <label>Mode
+          <select id="set-mode"></select>
+        </label>
+        <label>Rounds
+          <select id="set-rounds"></select>
+        </label>
+        <label>Time
+          <select id="set-time"></select>
+        </label>
+      </div>
+      <p id="lobby-wait" class="muted center">Waiting for the host to start…</p>
+      <button id="btn-start" class="btn btn-red">Start match</button>
+      <div class="row">
+        <button class="link" data-go="howto">How to play</button>
+        <button id="btn-leave" class="link">Leave room</button>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section id="screen-game" class="screen">
+      <header class="scorebar">
+        <div class="score score-attack"><span>Attack</span><strong id="score-attack">0</strong></div>
+        <div class="round-info"><span id="round-label">Round 1/10</span><b id="mode-label">Blur</b></div>
+        <div class="score score-defense"><span>Defense</span><strong id="score-defense">0</strong></div>
+      </header>
+      <div class="timer"><div id="timer-fill"></div><span id="timer-text">30</span></div>
+
+      <div id="clue" class="clue"></div>
+
+      <div id="reveal" class="reveal hidden">
+        <span class="muted">The agent was</span>
+        <h2 id="reveal-name">Jett</h2>
+        <img id="reveal-img" alt="" />
+        <p id="reveal-info"></p>
+        <ul id="reveal-points"></ul>
+      </div>
+
+      <div class="found">
+        <ul id="found-attack" class="found-list t-attack"></ul>
+        <ul id="found-defense" class="found-list t-defense"></ul>
+      </div>
+
+      <form id="guess-form" class="guess" autocomplete="off">
+        <ul id="suggestions" class="suggestions"></ul>
+        <input id="guess-input" placeholder="Type an agent…" autocapitalize="off" spellcheck="false" />
+        <button class="btn btn-red" type="submit">Go</button>
+      </form>
+      <p id="guess-done" class="found-msg hidden"></p>
+      <button id="btn-quit" class="link">Quitter le match</button>
+    </section>
+
+    <!-- END -->
+    <section id="screen-end" class="screen">
+      <img src="img/logo.png" alt="" class="brand brand-small" />
+      <h2 id="end-title" class="end-title">Attack wins</h2>
+      <div class="final-scores">
+        <div class="score score-attack"><span>Attack</span><strong id="end-attack">0</strong></div>
+        <div class="score score-defense"><span>Defense</span><strong id="end-defense">0</strong></div>
+      </div>
+      <h3>Top players</h3>
+      <ol id="end-top" class="podium"></ol>
+      <button id="btn-again" class="btn btn-red">Play again</button>
+      <p id="end-wait" class="muted center">Waiting for the host…</p>
+      <button id="btn-leave2" class="link">Leave room</button>
+    </section>
+
+    <div id="toast" class="toast hidden"></div>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
